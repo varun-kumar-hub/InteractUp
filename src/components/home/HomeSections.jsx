@@ -75,6 +75,7 @@ export default function HomeSections() {
 
       {/* 2. Interactive Student Progression Journey */}
       <section
+        data-tour-stop="home-journey"
         className="border-b border-rule px-4 py-10 sm:px-6 lg:px-8 lg:py-12"
         aria-labelledby="journey-title"
       >
@@ -184,6 +185,7 @@ export default function HomeSections() {
 
       {/* 3. Active Events & Explore Programmes Ecosystem */}
       <section
+        data-tour-stop="home-showcases"
         className="border-b border-rule px-4 py-10 sm:px-6 lg:px-8 lg:py-12"
         aria-labelledby="showcases-title"
       >

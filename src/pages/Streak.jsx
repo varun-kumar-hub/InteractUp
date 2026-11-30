@@ -118,7 +118,7 @@ export default function Streak() {
       </PageHeader>
 
       {/* Streak Rules */}
-      <section className="border-b border-rule bg-surface px-4 py-12 sm:px-6 lg:px-8">
+      <section data-tour-stop="streak-rules" className="border-b border-rule bg-surface px-4 py-12 sm:px-6 lg:px-8">
         <div className="mx-auto grid max-w-7xl gap-6 md:grid-cols-3">
           {STREAK_RULES.map((rule, idx) => (
             <div key={rule.title} className="border-t-2 border-vermilion pt-4">
@@ -131,7 +131,7 @@ export default function Streak() {
       </section>
 
       {/* Interactive Ladder Simulator */}
-      <section className="border-b border-rule px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
+      <section data-tour-stop="streak-simulator" className="border-b border-rule px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
         <div className="mx-auto max-w-7xl">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
@@ -306,7 +306,7 @@ export default function Streak() {
       </section>
 
       {/* LinkedIn Portfolio Post Builder */}
-      <section className="bg-paper-warm/70 px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
+      <section data-tour-stop="streak-linkedin" className="bg-paper-warm/70 px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
         <div className="mx-auto max-w-7xl">
           <span className="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-vermilion-ink">
             Personal Branding Tool

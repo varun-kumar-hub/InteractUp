@@ -30,7 +30,7 @@ export function Startup() {
         </a>
       </PageHeader>
 
-      <section className="border-b border-rule px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
+      <section data-tour-stop="startup-pillars" className="border-b border-rule px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
         <div className="mx-auto max-w-7xl">
           <p className="font-editorial max-w-3xl text-2xl leading-snug text-ink sm:text-3xl">
             {STARTUP.checkin}
@@ -51,7 +51,7 @@ export function Startup() {
         </div>
       </section>
 
-      <section className="px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
+      <section data-tour-stop="startup-matching" className="px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
         <div className="spotlight-panel mx-auto flex max-w-7xl flex-col justify-between gap-6 rounded-2xl p-7 sm:p-8 md:flex-row md:items-center">
           <div>
             <span className="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-contrast-accent">
@@ -98,7 +98,7 @@ export function Nutrients() {
         </a>
       </PageHeader>
 
-      <section className="border-b border-rule px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
+      <section data-tour-stop="nutrients-cycle" className="border-b border-rule px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
         <div className="mx-auto max-w-7xl">
           <p className="font-editorial max-w-3xl text-2xl leading-snug text-ink sm:text-3xl">
             {NUTRIENTS.how}
@@ -133,7 +133,7 @@ export function Nutrients() {
         </div>
       </section>
 
-      <section className="px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
+      <section data-tour-stop="nutrients-invite" className="px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
         <div className="surface-card mx-auto flex max-w-7xl flex-col justify-between gap-6 rounded-2xl p-7 sm:p-8 md:flex-row md:items-center">
           <div>
             <span className="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-ochre">

@@ -49,7 +49,7 @@ export default function Circles() {
       />
 
       {/* Interactive Matcher */}
-      <section className="border-b border-rule px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
+      <section data-tour-stop="circles-quiz" className="border-b border-rule px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
         <div className="mx-auto max-w-7xl">
           <CircleQuiz
             onBrowseAll={() =>
@@ -60,7 +60,7 @@ export default function Circles() {
       </section>
 
       {/* Searchable & Filterable Initiatives Explorer */}
-      <section ref={explorerRef} className="border-b border-rule bg-paper-warm/50 px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
+      <section ref={explorerRef} data-tour-stop="circles-explorer" className="border-b border-rule bg-paper-warm/50 px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
         <div className="mx-auto max-w-7xl">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>

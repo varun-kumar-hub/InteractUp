@@ -96,6 +96,7 @@ export default function HomeHero({
   return (
     <section
       ref={heroRef}
+      data-tour-stop="home-hero"
       className="relative overflow-hidden border-b border-rule px-4 pb-5 pt-7 sm:px-6 sm:pt-9 lg:px-8 lg:pt-11"
     >
       <div className="mx-auto max-w-7xl">

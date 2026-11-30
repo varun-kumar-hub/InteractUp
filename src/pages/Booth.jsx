@@ -688,7 +688,7 @@ export default function Booth() {
       <section className="px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
         <div className="mx-auto grid max-w-7xl gap-7 lg:grid-cols-[1.55fr_1fr] lg:items-start">
           {/* Interactive Console */}
-          <div className="spotlight-panel rounded-3xl p-6 shadow-lg sm:p-10" aria-live="polite">
+          <div data-tour-stop="booth-console" className="spotlight-panel rounded-3xl p-6 shadow-lg sm:p-10" aria-live="polite">
             {phase === 'ready' && (
               <div>
                 <div className="flex flex-wrap items-center justify-between gap-3 border-b border-contrast-rule pb-4">
@@ -993,7 +993,7 @@ export default function Booth() {
           </div>
 
           {/* Honest Guide & Browser Behavior Notes */}
-          <aside className="space-y-6">
+          <aside data-tour-stop="booth-rubric" className="space-y-6">
             <div className="surface-card rounded-3xl p-6 sm:p-8">
               <h2 className="font-display text-lg font-bold text-ink">How the booth works</h2>
               <ol className="mt-5 space-y-5">

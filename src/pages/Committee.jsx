@@ -103,7 +103,7 @@ export default function Committee() {
       </PageHeader>
 
       {/* Tenure Tabs & Roster */}
-      <section className="border-b border-rule px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
+      <section data-tour-stop="committee-roster" className="border-b border-rule px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
         <div className="mx-auto max-w-7xl">
           <div className="flex flex-wrap items-center justify-between gap-4">
             <div role="tablist" aria-label="Committee tenure" className="flex flex-wrap gap-2">
@@ -212,7 +212,7 @@ export default function Committee() {
       </section>
 
       {/* Committee Privileges & Benefits Charter */}
-      <section className="bg-paper-warm/70 px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
+      <section data-tour-stop="committee-benefits" className="bg-paper-warm/70 px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
         <div className="mx-auto max-w-7xl">
           <span className="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-vermilion-ink">
             Executive &amp; Volunteer Privilege Charter

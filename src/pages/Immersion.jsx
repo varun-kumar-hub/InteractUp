@@ -130,7 +130,7 @@ export default function Immersion() {
       </section>
 
       {/* 01 Pedagogy & 12 Competencies */}
-      <section className="border-b border-rule px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
+      <section data-tour-stop="immersion-overview" className="border-b border-rule px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
         <div className="mx-auto max-w-7xl">
           <div className="grid gap-6 lg:grid-cols-[1.2fr_1fr] lg:items-end">
             <div>
@@ -229,7 +229,7 @@ export default function Immersion() {
       </section>
 
       {/* 03 Real Delhi Market Challenge & Mind Games Explorer */}
-      <section className="border-b border-rule px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
+      <section data-tour-stop="immersion-games" className="border-b border-rule px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
         <div className="mx-auto max-w-7xl space-y-12">
           <div className="grid gap-8 lg:grid-cols-[1.1fr_1fr] lg:items-center">
             <div>
@@ -438,7 +438,7 @@ export default function Immersion() {
       </section>
 
       {/* 06 Cohort Budget Estimator & Inclusions */}
-      <section id="estimator" className="px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
+      <section id="estimator" data-tour-stop="immersion-estimator" className="px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
         <div className="mx-auto max-w-7xl">
           <span className="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-vermilion-ink">
             06 · Institutional Investment

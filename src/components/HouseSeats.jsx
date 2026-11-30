@@ -47,7 +47,7 @@ export default function HouseSeats() {
   }, [])
 
   return (
-    <section className="border-b border-rule bg-paper-warm/65 px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
+    <section data-tour-stop="impact-houses" className="border-b border-rule bg-paper-warm/65 px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
       <div className="mx-auto grid max-w-7xl gap-8 lg:grid-cols-[1fr_1.1fr] lg:items-center">
         <div>
           <span className="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-vermilion-ink">

@@ -21,7 +21,7 @@ export default function Announcements() {
         intro="Verified community milestones, fluency batch slots, and offline city chapter meetups across InteractUp."
       />
 
-      <section className="px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
+      <section data-tour-stop="announcements-feed" className="px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
         <div className="mx-auto max-w-5xl">
           <div role="group" aria-label="Filter announcements" className="flex flex-wrap gap-2">
             {TAGS.map((tag) => {

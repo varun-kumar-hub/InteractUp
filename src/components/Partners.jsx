@@ -30,7 +30,7 @@ export default function Partners({ defaultTab = 'brand' }) {
   }
 
   return (
-    <section id="partner" className="px-4 py-10 sm:px-6 lg:px-8 lg:py-12" aria-labelledby="partner-title">
+    <section id="partner" data-tour-stop="impact-partners" className="px-4 py-10 sm:px-6 lg:px-8 lg:py-12" aria-labelledby="partner-title">
       <div className="mx-auto max-w-7xl">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <div>

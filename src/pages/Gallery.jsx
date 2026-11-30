@@ -41,7 +41,7 @@ export default function Gallery() {
       <section className="px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
         <div className="mx-auto max-w-7xl">
           {/* Filters + Search */}
-          <div className="surface-card flex flex-col gap-4 rounded-2xl p-4 sm:flex-row sm:items-center sm:justify-between">
+          <div data-tour-stop="gallery-controls" className="surface-card flex flex-col gap-4 rounded-2xl p-4 sm:flex-row sm:items-center sm:justify-between">
             <div role="group" aria-label="Filter gallery items" className="flex flex-wrap gap-2">
               {GALLERY_FILTERS.map((f) => {
                 const count =
@@ -95,7 +95,7 @@ export default function Gallery() {
               </button>
             </div>
           ) : (
-            <ul className="mt-10 columns-1 gap-6 sm:columns-2 lg:columns-3">
+            <ul data-tour-stop="gallery-grid" className="mt-10 columns-1 gap-6 sm:columns-2 lg:columns-3">
               {items.map((item) => (
                 <li key={item.id} className="mb-6 break-inside-avoid">
                   <button

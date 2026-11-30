@@ -20,7 +20,7 @@ export default function Impact() {
           <HouseSeats />
 
           {/* The Goodwill Foundations of InteractUp */}
-          <section className="border-b border-rule px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
+          <section data-tour-stop="impact-foundations" className="border-b border-rule px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
             <div className="mx-auto max-w-7xl">
               <span className="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-vermilion-ink">
                 Goodwill Architecture
