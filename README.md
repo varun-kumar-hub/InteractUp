@@ -227,9 +227,7 @@ Transparent distinction between developer tooling, AI assistance during engineer
 | **GitHub Repository** | [`https://github.com/varun-kumar-hub/InteractUp`](https://github.com/varun-kumar-hub/InteractUp) |
 | **Live Deployed Website (Vercel)** | `TO BE UPDATED` |
 | **Google Drive Project Folder** | `TO BE UPDATED` |
-| **Demo Walkthrough Video** | `TO BE UPDATED` |
 
----
 
 ## Implemented Scope & Known Limitations
 
