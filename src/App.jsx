@@ -296,7 +296,6 @@ export default function App() {
             <Page
               key={route}
               introActive={showIntro}
-              onReplayIntro={replayIntro}
               onOpenPalette={() => setPaletteOpen(true)}
               onStartTour={startTour}
             />
@@ -305,7 +304,7 @@ export default function App() {
 
         <ApplicationPortal />
 
-        <Footer onReplayIntro={replayIntro} />
+        <Footer />
       </div>
     </div>
   )

@@ -1,8 +1,8 @@
 import { BRAND, LINKS, ROUTES } from '../data/content'
 import { href } from '../router'
-import { ArrowRightIcon, ExternalIcon, PlayIcon } from './Icons'
+import { ArrowRightIcon, ExternalIcon } from './Icons'
 
-export default function Footer({ onReplayIntro }) {
+export default function Footer() {
   return (
     <footer className="relative z-10 border-t border-rule bg-paper-warm/58 backdrop-blur-[2px]">
       <div className="mx-auto max-w-7xl px-4 pb-8 pt-10 sm:px-6 lg:px-8">
@@ -140,16 +140,6 @@ export default function Footer({ onReplayIntro }) {
         <div className="flex flex-wrap items-center justify-between gap-4 border-t border-rule pt-6 text-xs text-ink-muted">
           <p>© {new Date().getFullYear()} InteractUp Community. Made for students and builders.</p>
           <div className="flex flex-wrap items-center gap-4">
-            {onReplayIntro && (
-              <button
-                type="button"
-                onClick={onReplayIntro}
-                className="inline-flex items-center gap-1.5 font-semibold text-vermilion-ink hover:underline"
-              >
-                <PlayIcon className="h-3 w-3" />
-                Replay Light Passage
-              </button>
-            )}
             <span>Static client app • Preferences stored locally</span>
           </div>
         </div>

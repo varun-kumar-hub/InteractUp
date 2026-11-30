@@ -57,7 +57,6 @@ function VoiceHorizonRibbon() {
 
 export default function HomeHero({
   introActive = false,
-  onReplayIntro,
   onOpenPalette,
   onStartTour,
 }) {

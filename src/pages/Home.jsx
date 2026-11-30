@@ -3,7 +3,6 @@ import HomeSections from '../components/home/HomeSections'
 
 export default function Home({
   introActive = false,
-  onReplayIntro,
   onOpenPalette,
   onStartTour,
 }) {
@@ -11,7 +10,6 @@ export default function Home({
     <>
       <HomeHero
         introActive={introActive}
-        onReplayIntro={onReplayIntro}
         onOpenPalette={onOpenPalette}
         onStartTour={onStartTour}
       />

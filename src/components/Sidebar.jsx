@@ -43,7 +43,6 @@ export default function Sidebar({
   onToggleTheme,
   soundOn,
   onToggleSound,
-  onReplayIntro,
   onOpenPalette,
   onStartTour,
 }) {
@@ -236,7 +235,7 @@ export default function Sidebar({
             </div>
           </nav>
 
-          {/* Anchored Bottom Utilities: Replay Intro, Sound, Fixed Bottom Theme Toggle, Official WhatsApp */}
+          {/* Anchored Bottom Utilities: Sound, Theme Toggle, Official WhatsApp */}
           <div
             data-lp-sidebar-footer
             className="shrink-0 space-y-2 border-t border-rule p-2.5"
@@ -297,16 +296,7 @@ export default function Sidebar({
                     <span>Auto Showcase Tour</span>
                   </button>
                 )}
-                {onReplayIntro && (
-                  <button
-                    type="button"
-                    onClick={onReplayIntro}
-                    className="flex h-8 w-full items-center justify-center gap-2 rounded-[4px] border border-rule bg-surface px-2.5 font-mono text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-soft transition-colors hover:border-vermilion-ink hover:text-ink"
-                  >
-                    <PlayIcon className="h-2.5 w-2.5 text-vermilion-ink" />
-                    <span>Replay Light Passage</span>
-                  </button>
-                )}
+
 
                 <div className="grid grid-cols-[1fr_auto] gap-1.5">
                   <button
@@ -533,19 +523,8 @@ export default function Sidebar({
                   <span>Auto Showcase Tour</span>
                 </button>
               )}
-              {onReplayIntro && (
-                <button
-                  type="button"
-                  onClick={() => {
-                    setMobileOpen(false)
-                    onReplayIntro()
-                  }}
-                  className="flex h-9 w-full items-center justify-center gap-2 rounded-[4px] border border-rule bg-surface font-mono text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-soft"
-                >
-                  <PlayIcon className="h-3 w-3 text-vermilion-ink" />
-                  <span>Replay Light Passage</span>
-                </button>
-              )}
+
+
               <a
                 href={LINKS.community}
                 target="_blank"
