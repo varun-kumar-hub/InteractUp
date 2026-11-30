@@ -1,0 +1,369 @@
+@import "tailwindcss";
+
+/* Default Light Archival Parchment Palette matching textured stationery & brushed brass identity */
+:root,
+html[data-theme="light"] {
+  color-scheme: light;
+  --th-paper: #F4EFE6;
+  --th-paper-warm: #ECE5D8;
+  --th-surface: #FCF9F2;
+  --th-elevated: #F1EAE0;
+  --th-contrast: #FCF9F2;
+  --th-contrast-ink: #171513;
+  --th-contrast-muted: #4E4840;
+  --th-contrast-rule: #CFC4B2;
+  --th-contrast-inner: #EFE7D9;
+  --th-contrast-accent: #996E2B;
+  --th-ink: #171513;
+  --th-ink-soft: #433E38;
+  --th-ink-muted: #6C655C;
+  --th-rule: #DDD4C6;
+  --th-rule-strong: #C2B6A3;
+
+  --th-vermilion: #D6B479;
+  --th-vermilion-dark: #C29C5E;
+  --th-vermilion-ink: #996E2B;
+  --th-vermilion-soft: rgba(214, 180, 121, 0.22);
+  --th-accent-on: #161412;
+
+  --th-champagne: #996E2B;
+  --th-ochre: #9A5528;
+  --th-ochre-soft: rgba(181, 86, 48, 0.11);
+
+  --th-forest: #176940;
+  --th-forest-soft: rgba(23, 105, 64, 0.11);
+
+  --th-glow: rgba(186, 140, 68, 0.2);
+  --th-shadow: 0 22px 46px -22px rgba(24, 20, 14, 0.16);
+}
+
+/* Dark Matte Textured Obsidian Palette (matching bff-3 reference) */
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --th-paper: #131210;
+  --th-paper-warm: #191815;
+  --th-surface: #1D1B18;
+  --th-elevated: #25221E;
+  --th-contrast: #191714;
+  --th-contrast-ink: #F8F3EA;
+  --th-contrast-muted: #ABA396;
+  --th-contrast-rule: rgba(214, 180, 121, 0.24);
+  --th-contrast-inner: #23201B;
+  --th-contrast-accent: #D6B479;
+  --th-ink: #FAF5EC;
+  --th-ink-soft: #CFC8BA;
+  --th-ink-muted: #938B7E;
+  --th-rule: #2B2823;
+  --th-rule-strong: #413C34;
+
+  --th-vermilion: #D6B479;
+  --th-vermilion-dark: #E3C48C;
+  --th-vermilion-ink: #D6B479;
+  --th-vermilion-soft: rgba(214, 180, 121, 0.14);
+  --th-accent-on: #141311;
+
+  --th-champagne: #E5C890;
+  --th-ochre: #E5C890;
+  --th-ochre-soft: rgba(214, 180, 121, 0.12);
+
+  --th-forest: #4ADE80;
+  --th-forest-soft: rgba(74, 222, 128, 0.13);
+
+  --th-glow: rgba(214, 180, 121, 0.2);
+  --th-shadow: 0 24px 56px -24px rgba(0, 0, 0, 0.72);
+}
+
+@theme inline {
+  --color-paper: var(--th-paper);
+  --color-paper-warm: var(--th-paper-warm);
+  --color-surface: var(--th-surface);
+  --color-elevated: var(--th-elevated);
+  --color-contrast: var(--th-contrast);
+  --color-contrast-ink: var(--th-contrast-ink);
+  --color-contrast-muted: var(--th-contrast-muted);
+  --color-contrast-rule: var(--th-contrast-rule);
+  --color-contrast-inner: var(--th-contrast-inner);
+  --color-contrast-accent: var(--th-contrast-accent);
+  --color-ink: var(--th-ink);
+  --color-ink-soft: var(--th-ink-soft);
+  --color-ink-muted: var(--th-ink-muted);
+  --color-rule: var(--th-rule);
+  --color-rule-strong: var(--th-rule-strong);
+
+  --color-vermilion: var(--th-vermilion);
+  --color-vermilion-dark: var(--th-vermilion-dark);
+  --color-vermilion-ink: var(--th-vermilion-ink);
+  --color-vermilion-soft: var(--th-vermilion-soft);
+  --color-accent-on: var(--th-accent-on);
+  --color-champagne: var(--th-champagne);
+  --color-ochre: var(--th-ochre);
+  --color-ochre-soft: var(--th-ochre-soft);
+  --color-forest: var(--th-forest);
+  --color-forest-soft: var(--th-forest-soft);
+
+  --font-editorial: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html {
+    background-color: var(--th-paper);
+    color: var(--th-ink);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transition: background-color 220ms ease, color 220ms ease;
+  }
+
+  body {
+    min-height: 100svh;
+    margin: 0;
+    background-color: var(--th-paper);
+    color: var(--th-ink);
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: var(--th-vermilion);
+    color: var(--th-accent-on);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--th-vermilion-ink);
+    outline-offset: 2px;
+  }
+}
+
+.font-editorial {
+  font-family: var(--font-editorial);
+  letter-spacing: -0.02em;
+}
+
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.015em;
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+/* Archival stationery card with tactile lift and brushed brass rim glow */
+.surface-card {
+  background-color: color-mix(in srgb, var(--th-surface) 88%, transparent);
+  border: 1px solid var(--th-rule);
+  box-shadow: var(--th-shadow);
+  transition: background-color 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Lightweight interactive row/tile with clean brass highlight */
+.hover-card {
+  transition: transform 200ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 200ms ease,
+    background-color 200ms ease,
+    box-shadow 200ms ease;
+}
+
+/* Deep textured obsidian showcase block contrasting cleanly in both Light and Dark themes */
+.spotlight-panel {
+  background-color: var(--th-contrast);
+  color: var(--th-contrast-ink);
+  border: 1px solid var(--th-contrast-rule);
+  box-shadow: var(--th-shadow);
+  transition: border-color 220ms ease, box-shadow 220ms ease, transform 220ms ease;
+}
+
+@media (hover: hover) {
+  .surface-card:hover {
+    transform: translateY(-3px);
+    border-color: color-mix(in srgb, var(--th-vermilion-ink) 55%, var(--th-rule-strong));
+    box-shadow: 0 24px 48px -18px var(--th-glow), var(--th-shadow);
+  }
+
+  .hover-card:hover {
+    transform: translateY(-2px);
+    border-color: color-mix(in srgb, var(--th-vermilion-ink) 65%, transparent);
+    background-color: var(--th-elevated);
+    box-shadow: 0 16px 34px -16px var(--th-glow);
+  }
+
+  .spotlight-panel:hover {
+    border-color: rgba(214, 180, 121, 0.45);
+    box-shadow: 0 26px 56px -18px var(--th-glow), var(--th-shadow);
+  }
+}
+
+/* Architectural uppercase monospace button primitives (matching crisp sharp corners) */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  padding: 0.65rem 1.25rem;
+  border-radius: 3px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  line-height: 1.2;
+  transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 180ms ease,
+    border-color 180ms ease,
+    color 180ms ease,
+    box-shadow 180ms ease;
+  cursor: pointer;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+@media (hover: hover) {
+  .btn:hover {
+    transform: translateY(-1.5px);
+  }
+}
+
+.btn-primary {
+  background-color: var(--th-ink);
+  color: var(--th-paper);
+  border: 1px solid var(--th-ink);
+}
+
+.btn-primary:hover {
+  background-color: var(--th-ink-soft);
+  border-color: var(--th-ink-soft);
+}
+
+.btn-accent {
+  background-color: var(--th-vermilion);
+  color: var(--th-accent-on);
+  border: 1px solid var(--th-vermilion);
+  box-shadow: 0 10px 26px -10px rgba(214, 180, 121, 0.55);
+}
+
+.btn-accent:hover {
+  background-color: var(--th-vermilion-dark);
+  border-color: var(--th-vermilion-dark);
+}
+
+.btn-outline,
+.btn-secondary {
+  background-color: var(--th-surface);
+  color: var(--th-ink);
+  border: 1px solid var(--th-rule-strong);
+}
+
+.btn-outline:hover,
+.btn-secondary:hover {
+  border-color: var(--th-vermilion-ink);
+  background-color: var(--th-elevated);
+}
+
+.btn-ghost-dark {
+  background-color: transparent;
+  color: var(--th-contrast-ink);
+  border: 1px solid var(--th-rule-strong);
+}
+
+.btn-ghost-dark:hover {
+  background-color: var(--th-vermilion-soft);
+  border-color: var(--th-vermilion-ink);
+}
+
+.btn-light-on-dark {
+  background-color: var(--th-contrast-ink);
+  color: var(--th-contrast);
+  border: 1px solid var(--th-contrast-ink);
+}
+
+.btn-light-on-dark:hover {
+  opacity: 0.88;
+}
+
+.input-field {
+  width: 100%;
+  min-height: 44px;
+  padding: 0.65rem 0.9rem;
+  border-radius: 6px;
+  border: 1px solid var(--th-rule-strong);
+  background-color: var(--th-surface);
+  color: var(--th-ink);
+  font-size: 0.9375rem;
+  transition: border-color 150ms ease, box-shadow 150ms ease, background-color 150ms ease;
+}
+
+.input-field::placeholder {
+  color: var(--th-ink-muted);
+}
+
+.input-field:focus {
+  outline: none;
+  border-color: var(--th-vermilion-ink);
+  box-shadow: 0 0 0 3px var(--th-vermilion-soft);
+}
+
+/* Custom sleek scrollbar for vertical split rail & main runway */
+.rail-scroll::-webkit-scrollbar {
+  width: 5px;
+}
+
+.rail-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.rail-scroll::-webkit-scrollbar-thumb {
+  background-color: var(--th-rule-strong);
+  border-radius: 9999px;
+}
+
+/* Keyboard skip link */
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: 1rem;
+  z-index: 60;
+  padding: 0.65rem 1rem;
+  border-radius: 0.25rem;
+  background-color: var(--th-ink);
+  color: var(--th-paper);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  transition: top 140ms ease;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+/* Active section highlight during Auto Showcase Tour */
+[data-tour-active="true"] {
+  outline: 2px solid var(--th-vermilion-ink);
+  outline-offset: -3px;
+  box-shadow: inset 0 0 0 1px var(--th-vermilion-soft);
+  transition: outline-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

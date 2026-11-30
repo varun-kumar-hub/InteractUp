@@ -1,0 +1,353 @@
+/* ==========================================================================
+   THE LIGHT PASSAGE — Architectural Threshold Entrance (GPU-only CSS)
+   01. The First Light -> 02. The Opening -> 03. Brand Reveal -> 04. Enter InteractUp
+   Only transform, opacity, and filter/clip-free static gradients are animated.
+   ========================================================================== */
+
+.lp-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #050507;
+  user-select: none;
+  pointer-events: auto;
+  will-change: opacity, transform;
+}
+
+/* Light matte dark-chamber walls parting slightly during the handoff */
+.lp-wall {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 68% 58% at 50% 47%, rgba(28, 30, 36, 0.28) 0%, rgba(5, 5, 7, 0.96) 62%, #050507 100%);
+}
+
+/* Perspective floor plane catching threshold light below the doorway */
+.lp-floor {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 36vh;
+  pointer-events: none;
+  background: linear-gradient(
+    to bottom,
+    rgba(18, 17, 15, 0) 0%,
+    rgba(12, 11, 10, 0.85) 35%,
+    #040406 100%
+  );
+  border-top: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+/* Scene 2–4: Perspective triangular/trapezoidal floor light spillway */
+.lp-floor-cone {
+  position: absolute;
+  left: 50%;
+  top: 72vh;
+  width: min(1240px, 145vw);
+  height: 34vh;
+  transform: translateX(-50%) scaleY(1);
+  transform-origin: 50% 0%;
+  pointer-events: none;
+  opacity: 0;
+  will-change: transform, opacity;
+  clip-path: polygon(39% 0%, 61% 0%, 96% 100%, 4% 100%);
+  background:
+    linear-gradient(
+      to bottom,
+      rgba(255, 250, 238, 0.42) 0%,
+      rgba(234, 219, 192, 0.16) 44%,
+      rgba(216, 198, 168, 0.04) 78%,
+      rgba(5, 5, 7, 0) 100%
+    );
+  filter: blur(8px);
+}
+
+/* Warm amber-ivory threshold glow pooling right at the bottom sill (Scene 3) */
+.lp-threshold-glow {
+  position: absolute;
+  left: 50%;
+  top: 72vh;
+  width: min(560px, 84vw);
+  height: 110px;
+  transform: translate(-50%, -44%);
+  pointer-events: none;
+  opacity: 0;
+  will-change: transform, opacity;
+  border-radius: 50%;
+  background: radial-gradient(
+    ellipse 56% 52% at 50% 45%,
+    rgba(255, 245, 224, 0.65) 0%,
+    rgba(229, 191, 134, 0.28) 45%,
+    rgba(5, 5, 7, 0) 78%
+  );
+  filter: blur(12px);
+}
+
+/* Scene 1: Razor-thin vertical shaft of light centered on the horizon */
+.lp-first-beam {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 3px;
+  height: 46vh;
+  transform: translate(-50%, -52%) scaleY(0);
+  transform-origin: center center;
+  pointer-events: none;
+  opacity: 0;
+  will-change: transform, opacity;
+  background: linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(248, 246, 242, 0.85) 14%,
+    #ffffff 50%,
+    rgba(248, 246, 242, 0.9) 88%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  box-shadow:
+    0 0 14px 2px rgba(255, 252, 245, 0.55),
+    0 0 38px 6px rgba(226, 234, 244, 0.18);
+}
+
+/* Outer atmospheric door halo (Scene 2 & 3 architectural jamb reflection) */
+.lp-portal-bloom {
+  position: absolute;
+  left: 50%;
+  top: 49vh;
+  width: min(360px, 72vw);
+  height: 52vh;
+  transform: translate(-50%, -50%) scaleX(0.06);
+  transform-origin: center center;
+  pointer-events: none;
+  opacity: 0;
+  will-change: transform, opacity;
+  background: radial-gradient(
+    ellipse 64% 66% at 50% 50%,
+    rgba(252, 249, 242, 0.34) 0%,
+    rgba(218, 222, 228, 0.12) 48%,
+    rgba(5, 5, 7, 0) 78%
+  );
+  filter: blur(18px);
+}
+
+/* Scene 2–4: The Architectural Light Passage Portal
+   Scales cleanly along X during The Opening, then zooms smoothly to fill viewport */
+.lp-portal {
+  position: absolute;
+  left: 50%;
+  top: 49vh;
+  width: min(296px, 64vw);
+  height: 46vh;
+  transform: translate(-50%, -50%) scaleX(0.01);
+  transform-origin: center center;
+  border-radius: 2px;
+  pointer-events: none;
+  opacity: 0;
+  will-change: transform, opacity;
+  background:
+    radial-gradient(
+      circle at 50% 42%,
+      #ffffff 0%,
+      #fcf9f2 54%,
+      #f4efe6 100%
+    );
+  box-shadow:
+    0 0 0 1px rgba(255, 252, 244, 0.65),
+    0 0 42px rgba(252, 249, 242, 0.45),
+    0 18px 80px rgba(232, 214, 184, 0.24);
+}
+
+/* Subtle architectural side-jamb lines framing the luminous opening */
+.lp-jamb-left,
+.lp-jamb-right {
+  position: absolute;
+  top: 26vh;
+  height: 46vh;
+  width: 1px;
+  pointer-events: none;
+  opacity: 0;
+  will-change: transform, opacity;
+  background: linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.32) 15%,
+    rgba(255, 255, 255, 0.4) 85%,
+    rgba(255, 255, 255, 0.08) 100%
+  );
+}
+
+.lp-jamb-left {
+  left: calc(50% - min(148px, 32vw));
+}
+
+.lp-jamb-right {
+  left: calc(50% + min(148px, 32vw));
+}
+
+/* Scene 3: Brand Reveal — sits crisply centered inside the bright luminous doorway */
+.lp-brand {
+  position: relative;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  pointer-events: none;
+  padding: 0 24px;
+  transform: translateY(-1vh);
+}
+
+.lp-logo-stage {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 82px;
+  height: 82px;
+  border-radius: 16px;
+  background: rgba(252, 249, 242, 0.94);
+  border: 1px solid rgba(23, 21, 19, 0.14);
+  box-shadow:
+    0 12px 28px rgba(23, 21, 19, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  opacity: 0;
+  will-change: transform, opacity;
+}
+
+.lp-logo-img {
+  width: 58px;
+  height: 58px;
+  object-fit: contain;
+  display: block;
+}
+
+.lp-title {
+  margin: 18px 0 0;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(1.7rem, 3.6vw, 2.35rem);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1;
+  color: #171513;
+  opacity: 0;
+  will-change: transform, opacity;
+}
+
+/* Tagline emerges below the logo with a soft pill scrim so it stays razor-sharp
+   over both bright threshold light and the dark transition zone */
+.lp-tagline-wrap {
+  margin-top: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 14px;
+  border-radius: 3px;
+  background: rgba(23, 21, 19, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  opacity: 0;
+  will-change: transform, opacity;
+}
+
+.lp-tagline {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: clamp(0.62rem, 1.3vw, 0.72rem);
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: #fcf9f2;
+  white-space: nowrap;
+}
+
+/* Final viewport wash matching active user theme (default archival parchment) */
+.lp-handoff-wash {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  will-change: opacity;
+  background: var(--th-paper, #F4EFE6);
+}
+
+/* Skip button — subtle top-right architectural hairline pill */
+.lp-skip {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  z-index: 10;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 3px;
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #d6cfc3;
+  background: rgba(23, 21, 19, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  cursor: pointer;
+  transition: color 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
+}
+
+.lp-skip:hover,
+.lp-skip:focus-visible {
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.42);
+  background: rgba(34, 31, 28, 0.94);
+  outline: none;
+}
+
+@media (max-width: 640px) {
+  .lp-portal {
+    width: min(260px, 76vw);
+    height: 44vh;
+  }
+
+  .lp-portal-bloom {
+    width: min(320px, 86vw);
+    height: 50vh;
+  }
+
+  .lp-jamb-left {
+    left: calc(50% - min(130px, 38vw));
+  }
+
+  .lp-jamb-right {
+    left: calc(50% + min(130px, 38vw));
+  }
+
+  .lp-floor-cone {
+    top: 71vh;
+    clip-path: polygon(34% 0%, 66% 0%, 100% 100%, 0% 100%);
+  }
+
+  .lp-threshold-glow {
+    top: 71vh;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lp-first-beam,
+  .lp-portal-bloom,
+  .lp-floor-cone,
+  .lp-threshold-glow {
+    display: none;
+  }
+
+  .lp-portal {
+    opacity: 1;
+    transform: translate(-50%, -50%) scaleX(1);
+  }
+
+  .lp-logo-stage,
+  .lp-title,
+  .lp-tagline-wrap {
+    opacity: 1;
+  }
+}

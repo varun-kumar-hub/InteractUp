@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>InteractUp — Student Leadership, Speaking &amp; Community Ecosystem</title>
+    <meta
+      name="description"
+      content="InteractUp is a pan-India student leadership and public speaking community where 5,000+ members across 45+ colleges conquer stage anxiety, build genuine networks, and grow together."
+    />
+    <meta name="theme-color" content="#F4EFE6" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="InteractUp" />
+    <meta property="og:title" content="InteractUp — Where Nervous Talkers Become National Leaders" />
+    <meta
+      property="og:description"
+      content="A 100% free national community of 5,000+ students across 45+ colleges learning to speak fearlessly, connect authentically, and build together."
+    />
+    <meta property="og:image" content="https://www.interactup.in/assets/images/logo.png" />
+    <link rel="icon" href="https://www.interactup.in/assets/images/logo.png" type="image/png" />
+    <link rel="alternate icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="dns-prefetch" href="https://www.interactup.in" />
+    <link rel="preconnect" href="https://www.interactup.in" crossorigin />
+    <link rel="preload" as="image" href="https://www.interactup.in/assets/images/logo.png" />
+    <link rel="preload" as="image" href="https://www.interactup.in/assets/images/hologram_friends.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      ;(function () {
+        try {
+          var saved = localStorage.getItem('iu-theme-v2')
+          var theme = saved === 'dark' || saved === 'light' ? saved : 'light'
+          document.documentElement.dataset.theme = theme
+          var meta = document.querySelector('meta[name="theme-color"]')
+          if (meta) meta.setAttribute('content', theme === 'dark' ? '#131210' : '#F4EFE6')
+        } catch (e) {
+          document.documentElement.dataset.theme = 'light'
+        }
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
