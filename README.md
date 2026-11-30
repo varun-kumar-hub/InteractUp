@@ -206,22 +206,6 @@ npm run preview
 
 ---
 
-## Visual Documentation & Walkthrough Media
-
-No local screenshot files are currently committed in this repository (a `screenshots/` directory has not been added yet). Before final hackathon submission, capture and store screenshots at the paths below:
-
-```markdown
-<!-- Capture and save to d:\InteractUp\screenshots\ before enabling -->
-- Homepage (Light Parchment & Hero): `screenshots/homepage.png` *(missing — capture pending)*
-- Collapsible / Pinned Sidebar Navigation: `screenshots/sidebar.png` *(missing — capture pending)*
-- AutoTour Guided Overlay & Spotlight: `screenshots/autotour.png` *(missing — capture pending)*
-- 30-Second Speak Booth & PNG Score Card: `screenshots/speak-booth.png` *(missing — capture pending)*
-- Mobile Experience (360px–412px Viewport): `screenshots/mobile.png` *(missing — capture pending)*
-```
-
-- **Demo Walkthrough Video:** `TO BE UPDATED`
-
----
 
 ## Development Workflow & AI Usage Disclosure
 
