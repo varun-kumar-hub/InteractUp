@@ -150,6 +150,7 @@ flowchart TD
 ---
 
 
+
 ### Browser Storage & External Integrations
 
 - **Environment Variables:** None required. No API keys or server secrets are referenced anywhere in the codebase.
@@ -207,6 +208,9 @@ npm run preview
 ---
 
 
+
+---
+
 ## Development Workflow & AI Usage Disclosure
 
 Transparent distinction between developer tooling, AI assistance during engineering, and runtime application logic:
@@ -219,14 +223,6 @@ Transparent distinction between developer tooling, AI assistance during engineer
   - **AutoTour (`speechEngine.js`)** renders pre-authored scripts (`tourScript.js`) via the browser's local `window.speechSynthesis` API when enabled.
 
 ---
-
-## Hackathon Submission Information
-
-| Submission Item | Link / Status |
-|---|---|
-| **GitHub Repository** | [`https://github.com/varun-kumar-hub/InteractUp`](https://github.com/varun-kumar-hub/InteractUp) |
-| **Live Deployed Website (Vercel)** | `TO BE UPDATED` |
-| **Google Drive Project Folder** | `TO BE UPDATED` |
 
 
 ## Implemented Scope & Known Limitations
